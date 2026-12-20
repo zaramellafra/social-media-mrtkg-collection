@@ -1,0 +1,34 @@
+# Personalità meme del brand
+
+- **Obiettivo principale:** engagement e riconoscibilità
+- **Piattaforme adatte:** Instagram, TikTok, X
+- **Formati adatti:** meme, immagine, Reel breve
+- **Difficoltà:** media
+- **Tag:** `meme`, `identity`, `entertainment`, `community`
+
+## In breve
+
+Il brand costruisce una voce breve, reattiva e riconoscibile, usando formati meme coerenti con la propria personalità invece di inseguire ogni trend.
+
+## Come funziona
+
+1. Definire tono, limiti e temi ricorrenti.
+2. Creare formati e reazioni ripetibili.
+3. Pubblicare con continuità e tempismo.
+4. Lasciare che la community riconosca e anticipi la voce del brand.
+
+## Quando usarlo
+
+Quando il pubblico apprezza ironia e immediatezza e il brand può sostenere quel tono anche nei momenti difficili.
+
+## Quando evitarlo
+
+Quando il settore richiede formalità costante o il team non può moderare e rispondere con continuità.
+
+## Esempi
+
+- [Ryanair — Immediately no](../examples/instagram/2026-ryanair-immediately-no.md)
+
+## Metriche da osservare
+
+Commenti, condivisioni, follower qualificati, sentiment e riconoscimento del tono.

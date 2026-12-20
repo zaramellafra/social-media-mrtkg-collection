@@ -2,19 +2,17 @@
 
 Un pattern è una meccanica che compare in più esempi, oppure che da un singolo caso forte può essere generalizzata con cautela.
 
-Ogni pattern deve spiegare:
-
-- il problema o l'obiettivo a cui risponde;
-- come funziona;
-- quando usarlo e quando evitarlo;
-- quali esempi lo dimostrano;
-- come adattarlo senza copiare contenuti o identità altrui;
-- quali metriche osservare per capire se sta funzionando.
+Ogni pattern spiega obiettivo, funzionamento, contesti adatti, limiti, esempi collegati e metriche da osservare.
 
 ## Indice
 
 | Pattern | Obiettivo principale | Esempi collegati |
 |---|---|---|
-| _Da popolare_ |  |  |
+| [Mascotte in una storia partecipativa](mascotte-storia-partecipativa.md) | Engagement e retention | Duolingo |
+| [Collaborazione pop-culture nel linguaggio del brand](collaborazione-pop-culture-linguaggio-brand.md) | Awareness | Duolingo, Jacquemus, LEGO |
+| [Lancio legato a una sfida](lancio-legato-a-una-sfida.md) | Product launch | Nike, Jacquemus |
+| [Prodotto come spettacolo](prodotto-come-spettacolo.md) | Awareness e condivisione | LEGO |
+| [Rituale annuale condivisibile](rituale-annuale-condivisibile.md) | Retention e condivisione | Spotify |
+| [Personalità meme del brand](personalita-meme-del-brand.md) | Engagement e riconoscibilità | Ryanair |
 
 Per aggiungere un pattern, partire da [`../templates/pattern.md`](../templates/pattern.md).

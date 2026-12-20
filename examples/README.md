@@ -1,21 +1,18 @@
 # Esempi
 
-Casi reali di strategie e contenuti di marketing sui social media.
+Post effettivi pubblicati da brand importanti, organizzati per piattaforma principale. Breakdown e case study di terzi possono essere citati come contesto secondario, ma non sostituiscono il post originale.
 
-Gli esempi sono organizzati per piattaforma principale:
+## Instagram
 
-- `instagram/`
-- `tiktok/`
-- `youtube/`
-- `linkedin/`
-- `cross-platform/`
-
-Altre cartelle possono essere aggiunte quando compaiono casi pertinenti.
-
-## Indice
-
-| Data | Brand / creator | Piattaforma | Obiettivo | Pattern collegati |
+| Data | Brand | Esempio | Obiettivo | Pattern collegati |
 |---|---|---|---|---|
-| _Da popolare_ |  |  |  |  |
+| 2025-02-17 | Duolingo | [Il mistero della morte di Duo](instagram/2025-duolingo-morte-di-duo.md) | Engagement e retention | Mascotte in una storia partecipativa |
+| 2026-12-15 | Duolingo x Marvel | [Doctor Duo](instagram/2026-duolingo-marvel-doctor-duo.md) | Awareness e community | Collaborazione pop-culture |
+| 2025-06-12 | Nike Women | [Breaking4](instagram/2025-nike-women-breaking4.md) | Brand positioning e lancio | Lancio legato a una sfida |
+| 2025-05-04 | Nike Basketball | [A'One di A'ja Wilson](instagram/2025-nike-basketball-aone.md) | Lancio e vendite | Lancio legato a una sfida |
+| 2025-09-24 | Jacquemus + Nike | [Moon Shoe](instagram/2025-jacquemus-nike-moon-shoe.md) | Lancio e awareness | Collaborazione pop-culture |
+| 2026-12-18 | LEGO x Marvel | [Il trono di Doctor Doom](instagram/2026-lego-marvel-doctor-doom.md) | Awareness e community | Prodotto come spettacolo |
+| 2025-12-03 | Spotify | [Wrapped](instagram/2025-spotify-wrapped.md) | Retention e condivisione | Rituale annuale condivisibile |
+| 2026-12-20 | Ryanair | [Immediately no](instagram/2026-ryanair-immediately-no.md) | Engagement e personalità | Personalità meme del brand |
 
 Per aggiungere un caso, partire da [`../templates/example.md`](../templates/example.md).
