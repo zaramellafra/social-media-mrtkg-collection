@@ -1,6 +1,6 @@
 # Social Media Marketing Collection
 
-Una biblioteca curata di **post effettivi pubblicati da brand importanti** come parte delle loro strategie di marketing sui social media, e dei **pattern replicabili** che se ne possono ricavare.
+Una biblioteca curata di **post effettivi di campagne social marketing di successo, di qualsiasi brand** come parte delle loro strategie di marketing sui social media, e dei **pattern replicabili** che se ne possono ricavare.
 
 La fonte primaria di ogni esempio deve essere il contenuto pubblicato dal brand, da un suo account ufficiale o da una collaborazione ufficiale. Breakdown, case study e contenuti educativi di terzi possono essere usati come contesto secondario, ma non sostituiscono il post originale e non costituiscono da soli un esempio della raccolta.
 
@@ -20,6 +20,7 @@ Non è una raccolta indiscriminata di link: ogni caso viene selezionato e analiz
 - [`templates/`](templates/) — modelli per documentare esempi e pattern in modo coerente.
 - [`research/`](research/) — ricerche, dati, trend e note di contesto.
 - [`docs/taxonomy.md`](docs/taxonomy.md) — categorie e tag utilizzati nella raccolta.
+- [`docs/research-rules.md`](docs/research-rules.md) — criteri di successo, punteggio di selezione, round quotidiano e regole di automiglioramento.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — criteri di selezione e processo di curatela.
 
 ## Come viene analizzato un esempio
@@ -44,4 +45,4 @@ Ogni scheda cerca di rispondere a queste domande:
 
 ## Stato
 
-Repository in costruzione. La prima fase consiste nel definire tassonomia e schede, poi popolare la raccolta con esempi selezionati e pattern collegati.
+La raccolta viene aggiornata con round quotidiani di ricerca: massimo cinque nuovi esempi verificati per round, solo se superano la soglia di qualità definita nelle regole di ricerca.

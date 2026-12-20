@@ -1,0 +1,87 @@
+# Regole di ricerca e automiglioramento
+
+Versione iniziale: 2026-12-21.
+
+## Ambito
+
+La ricerca è aperta a **qualsiasi brand**, settore, Paese e piattaforma social, purché la campagna abbia avuto un successo dimostrabile e il post effettivo del brand sia verificabile.
+
+Non è richiesto che il brand sia grande o famoso. Un brand piccolo con una campagna eccezionalmente efficace è più utile di un brand globale con un post ordinario.
+
+## Regola primaria
+
+Ogni esempio deve partire dal post effettivo pubblicato dal brand, da un suo account ufficiale o da una collaborazione ufficiale.
+
+Breakdown, spiegazioni, case study e articoli di terzi possono servire per scoprire una campagna o aggiungere contesto, ma non sostituiscono la fonte primaria.
+
+Per le immagini si usano solo link alla fonte o all'anteprima; le immagini dei brand non vengono copiate nella repository.
+
+## Che cosa conta come successo
+
+Il successo deve essere sostenuto da almeno un segnale osservabile, interpretato nel contesto di account, settore e piattaforma:
+
+- engagement pubblico insolitamente alto rispetto alla base del brand;
+- commenti e condivisioni che mostrano partecipazione, non solo esposizione;
+- contenuti generati dagli utenti, imitazioni o diffusione culturale;
+- partecipazione a una sfida, evento, rituale o meccanica della campagna;
+- sell-out, iscrizioni, download, vendite o altre conversioni dichiarate e attribuibili;
+- copertura earned media o adozione del formato da parte di altri brand;
+- risultati dichiarati dal brand, separati dalle metriche pubbliche osservate.
+
+I Mi piace assoluti non bastano: favoriscono i brand già grandi e non dimostrano da soli una strategia efficace.
+
+## Punteggio di selezione
+
+Ogni candidato viene valutato da 0 a 2 su cinque dimensioni:
+
+1. **Fonte primaria** — post ufficiale verificabile.
+2. **Evidenza di successo** — segnale pubblico o risultato attribuibile.
+3. **Chiarezza strategica** — obiettivo e meccanica riconoscibili.
+4. **Replicabilità** — pattern trasferibile ad altri contesti.
+5. **Novità e diversità** — aggiunge un settore, formato, Paese o meccanismo non già sovrarappresentato.
+
+Un esempio entra nella raccolta solo con almeno **7/10** e con punteggio positivo sia per fonte primaria sia per evidenza di successo.
+
+## Round quotidiano
+
+Ogni round:
+
+1. legge queste regole, gli indici esistenti e il registro dei round precedenti;
+2. sceglie query e settori in rotazione, evitando di ripetere sempre gli stessi brand;
+3. raccoglie candidati da post ufficiali e, solo per scoperta, da fonti secondarie;
+4. verifica autore, data, link, contesto e metriche pubbliche;
+5. deduplica per URL, codice del post e campagna;
+6. aggiunge al massimo **5 nuovi esempi** che superano la soglia;
+7. collega ogni esempio a pattern esistenti o crea un pattern solo quando il meccanismo è davvero distinto;
+8. aggiorna gli indici e pubblica le modifiche su GitHub;
+9. registra candidati accettati e scartati, motivi di scarto e query utilizzate;
+10. aggiorna le regole di ricerca in base agli errori e ai risultati del round.
+
+Se nessun candidato supera la soglia, il round non aggiunge esempi: la qualità ha priorità sulla quantità.
+
+## Automiglioramento
+
+A ogni round bisogna chiedersi:
+
+- Quali query hanno prodotto post primari utili?
+- Quali query hanno prodotto soprattutto breakdown, consigli generici o post ordinari?
+- Quali brand, settori, Paesi e piattaforme sono sovrarappresentati?
+- Quali segnali di successo si sono rivelati affidabili o fuorvianti?
+- Quali pattern si ripetono, quali vanno uniti e quali vanno divisi?
+- Quale feedback esplicito di Fra deve modificare i criteri?
+
+Le modifiche alle regole devono essere piccole, motivate dai dati del round e registrate nel changelog. Il feedback esplicito di Fra ha priorità su qualsiasi inferenza automatica.
+
+Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distribuzione per settore, piattaforma e Paese.
+
+## Limiti permanenti
+
+- Non seguire account, mettere Mi piace, commentare o modificare interessi per fare ricerca.
+- Non copiare immagini o interi contenuti dei brand nella repository.
+- Non presentare metriche dichiarate come verificate indipendentemente.
+- Non abbassare la soglia solo per riempire il round quotidiano.
+- Non rimuovere esempi esistenti senza richiesta esplicita di Fra.
+
+## Changelog delle regole
+
+- **2026-12-21** — Ambito aperto a qualsiasi brand con una campagna social di successo; introdotti punteggio di selezione, round quotidiano e revisione delle query a ogni round.

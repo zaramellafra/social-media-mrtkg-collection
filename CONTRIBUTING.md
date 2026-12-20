@@ -4,7 +4,7 @@
 
 Un esempio può entrare nella raccolta quando:
 
-- è un post effettivo di un brand importante, pubblicato da un suo account ufficiale o da una collaborazione ufficiale;
+- è un post effettivo di una campagna social marketing di successo, di qualsiasi brand, pubblicato da un suo account ufficiale o da una collaborazione ufficiale;
 - proviene da una fonte pubblica e verificabile;
 - breakdown, spiegazioni e case study di terzi sono ammessi solo come fonti secondarie di contesto, non come esempio principale;
 - mostra una scelta strategica, creativa o distributiva interessante;
@@ -22,6 +22,10 @@ Sono particolarmente utili esempi di:
 - meme, trend e linguaggi di piattaforma usati in modo coerente con il brand;
 - funnel che collegano contenuto organico, lead generation e vendita;
 - strategie di nicchia con pubblici piccoli ma molto coinvolti.
+
+## Selezione e automiglioramento
+
+Criteri di successo, punteggio minimo, rotazione delle query e revisione delle regole a ogni round sono definiti in [`docs/research-rules.md`](docs/research-rules.md).
 
 ## Processo
 
