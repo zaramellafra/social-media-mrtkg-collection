@@ -1,6 +1,8 @@
 # Social Media Marketing Collection
 
-Una biblioteca curata di **esempi reali di strategie di marketing sui social media** e dei **pattern replicabili** che se ne possono ricavare.
+Una biblioteca curata di **post effettivi pubblicati da brand importanti** come parte delle loro strategie di marketing sui social media, e dei **pattern replicabili** che se ne possono ricavare.
+
+La fonte primaria di ogni esempio deve essere il contenuto pubblicato dal brand, da un suo account ufficiale o da una collaborazione ufficiale. Breakdown, case study e contenuti educativi di terzi possono essere usati come contesto secondario, ma non sostituiscono il post originale e non costituiscono da soli un esempio della raccolta.
 
 Non è una raccolta indiscriminata di link: ogni caso viene selezionato e analizzato per capire che cosa è stato fatto, perché può funzionare e come adattarlo a un altro brand, creator o progetto.
 

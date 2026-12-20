@@ -4,7 +4,9 @@
 
 Un esempio può entrare nella raccolta quando:
 
+- è un post effettivo di un brand importante, pubblicato da un suo account ufficiale o da una collaborazione ufficiale;
 - proviene da una fonte pubblica e verificabile;
+- breakdown, spiegazioni e case study di terzi sono ammessi solo come fonti secondarie di contesto, non come esempio principale;
 - mostra una scelta strategica, creativa o distributiva interessante;
 - può insegnare qualcosa oltre il singolo post;
 - ha abbastanza contesto da poter essere analizzato;
