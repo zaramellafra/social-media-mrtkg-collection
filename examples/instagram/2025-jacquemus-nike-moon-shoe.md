@@ -11,6 +11,12 @@
 - **Formato:** carosello
 - **Tag:** `product-launch`, `creator-collaboration`, `scarcity`, `identity`
 
+## Anteprima
+
+[![Anteprima del post Jacquemus + Nike Moon Shoe](https://scontent-mxp2-1.cdninstagram.com/v/t51.82787-15/554665126_18537803476019666_6316322842732784180_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzcyODgxODU4Mjc5NzY5NTY3OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=LcO7o130OB8Q7kNvwEAe7KP&_nc_oc=AdpO34UEPify0_8bon_sIVRkr_7R7ySod1_PZlMNMqTTrFOyAI1uqBChuYeZ2DqfSEZ2dJ8Fx9J23YnptPXBaIrv&_nc_zt=23&_nc_ht=scontent-mxp2-1.cdninstagram.com&_nc_gid=HFEAJ-hnYhrqUs8gt8nWvQ&_nc_ss=7b789&_nc_ct=FQQlBhUKLDwVCBUIJQQAAAA&oh=00_AQXzLmudKtwNJ24xUOTc8uFx-_Oy8X8aZvIy3KYw5I99ug&oe=6B2E4AC8)](https://www.instagram.com/p/DO_bMRqCBuc/)
+
+_Immagine collegata dalla fonte Instagram, non copiata nella repository. Il link CDN può scadere; il link al post resta la fonte permanente._
+
 ## Sintesi
 
 Jacquemus annuncia la Moon Shoe realizzata con Nike, collegando disponibilità in boutique, incontro fisico a Parigi e lancio online successivo.

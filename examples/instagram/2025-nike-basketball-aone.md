@@ -11,6 +11,12 @@
 - **Formato:** Reel
 - **Tag:** `product-launch`, `storytelling`, `identity`, `sales`
 
+## Anteprima
+
+[![Anteprima del Reel Nike Basketball A’One](https://scontent.cdninstagram.com/v/t51.75761-15/495443112_18508484380035900_4899209151512081753_n.jpg?stp=c0.420.1080.1080a_dst-jpg_e15_s320x320_tt6&_nc_cat=107&ig_cache_key=MzYyNTE3MzMyNDY2MjIxMTY3NzE4NTA4NDg0Mzc0MDM1OTAw.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFiQjA4eFNCSG9XIn0%3D&_nc_ohc=5yuH_nwGG9YQ7kNvwFw3cRT&_nc_oc=AdqIvDg3EoBH43B1kiMa_VJd5XdOCbs2-P3M7UaQMLkVKi41-NA8xJb5pxL3Neu4jjI&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=leBamEUaftk_Wwv-RapvIQ&_nc_ss=7b789&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQVRUwauigc12Sic8AEBqdrJNuyGfqZQWkbQvprWZM8ToQ&oe=6B2E2772)](https://www.instagram.com/reel/DJPM-6JtoRd/)
+
+_Immagine collegata dalla fonte Instagram, non copiata nella repository. Il link CDN può scadere; il link al post resta la fonte permanente._
+
 ## Sintesi
 
 Nike Basketball annuncia la scarpa signature di A'ja Wilson con un contenuto costruito intorno alla personalità dell'atleta e alla data di uscita.

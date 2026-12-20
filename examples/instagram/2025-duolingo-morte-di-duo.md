@@ -11,6 +11,12 @@
 - **Formato:** immagine
 - **Tag:** `community`, `participation`, `storytelling`, `identity`
 
+## Anteprima
+
+[![Anteprima del post Duolingo](https://scontent.cdninstagram.com/v/t51.75761-15/480197405_18488383009013493_3730434269363761566_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ig_cache_key=MzU3MDI4MTYyNzE0MDA2ODUwNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0JHMUcifQ%3D%3D&_nc_ohc=AqMnCw1dkqQQ7kNvwFxizp7&_nc_oc=AdpT91kB2YUqLUk4BDwAmh7o-l7CzqjeQRkgZXPymTY2AmuYXwAQRw9b7dt2adJr9SY&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=XfQUZqdoYwK9PrM6Mtj9fw&_nc_ss=7b789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVAKQXd8oUWqnbNbM0qH_cEPoUG3uZeVGx3xpe2qZRnQQ&oe=6B2E3B03)](https://www.instagram.com/p/DGMMDlFyZSb/)
+
+_Immagine collegata dalla fonte Instagram, non copiata nella repository. Il link CDN può scadere; il link al post resta la fonte permanente._
+
 ## Sintesi
 
 Duolingo trasforma la propria mascotte nel centro di un mistero narrativo e invita la community a contribuire alla sua risoluzione.
