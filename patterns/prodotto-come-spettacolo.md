@@ -28,6 +28,7 @@ Quando la spettacolarizzazione oscura il prodotto o non genera partecipazione.
 ## Esempi
 
 - [LEGO x Marvel — Il trono di Doctor Doom](../examples/instagram/2026-lego-marvel-doctor-doom.md)
+- [Blendtec — Will It Blend? iPad](../examples/youtube/2010-blendtec-will-it-blend-ipad.md)
 
 ## Metriche da osservare
 

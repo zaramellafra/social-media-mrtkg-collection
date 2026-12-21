@@ -28,6 +28,7 @@ Quando il settore richiede formalità costante o il team non può moderare e ris
 ## Esempi
 
 - [Ryanair — Immediately no](../examples/instagram/2026-ryanair-immediately-no.md)
+- [Aldi UK — #FreeCuthbert](../examples/x/2021-aldi-uk-freecuthbert.md)
 
 ## Metriche da osservare
 

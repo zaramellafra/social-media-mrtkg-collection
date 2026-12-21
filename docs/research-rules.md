@@ -74,6 +74,12 @@ Le modifiche alle regole devono essere piccole, motivate dai dati del round e re
 
 Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distribuzione per settore, piattaforma e Paese.
 
+## Query e verifica della fonte primaria
+
+- Le query con parole come breakdown, case study o strategy servono solo per scoperta: producono soprattutto contenuti di terzi. Per la verifica cercare sempre account ufficiale + nome campagna sulla piattaforma.
+- Un esempio entra solo se il post primario è ancora pubblicamente verificabile al momento dell'osservazione. Video rimossi o resi privati (es. campagne storiche YouTube) e post TikTok non verificabili senza login non bastano, anche se il successo è ben documentato da terzi: vanno registrati come scartati e riconsiderati solo se emerge una fonte primaria pubblica.
+- Per X, l'embed ufficiale può verificare autore, data e testo quando x.com blocca la navigazione; registrare eventuali letture metriche divergenti invece di scegliere la più alta.
+
 ## Limiti permanenti
 
 - Non seguire account, mettere Mi piace, commentare o modificare interessi per fare ricerca.
@@ -84,4 +90,5 @@ Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distr
 
 ## Changelog delle regole
 
+- **2026-12-21 (round 1)** — Aggiunta regola di verifica: fonte primaria ancora pubblica e verificabile; embed ufficiale X ammesso come verifica; query breakdown/case study solo per scoperta. Motivo: candidati e.l.f., Dove e Always scartati perché il post primario non era più verificabile pubblicamente.
 - **2026-12-21** — Ambito aperto a qualsiasi brand con una campagna social di successo; introdotti punteggio di selezione, round quotidiano e revisione delle query a ogni round.

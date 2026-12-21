@@ -30,6 +30,7 @@ Quando la sfida è artificiale o non dice nulla sul valore del prodotto.
 - [Nike Women — Breaking4](../examples/instagram/2025-nike-women-breaking4.md)
 - [Nike Basketball — A'One](../examples/instagram/2025-nike-basketball-aone.md)
 - [Jacquemus + Nike — Moon Shoe](../examples/instagram/2025-jacquemus-nike-moon-shoe.md)
+- [Popeyes — “…y'all good?”](../examples/x/2019-popeyes-yall-good.md)
 
 ## Metriche da osservare
 

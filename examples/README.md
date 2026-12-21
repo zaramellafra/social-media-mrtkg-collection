@@ -14,5 +14,20 @@ Post effettivi pubblicati da brand importanti, organizzati per piattaforma princ
 | 2026-12-18 | LEGO x Marvel | [Il trono di Doctor Doom](instagram/2026-lego-marvel-doctor-doom.md) | Awareness e community | Prodotto come spettacolo |
 | 2025-12-03 | Spotify | [Wrapped](instagram/2025-spotify-wrapped.md) | Retention e condivisione | Rituale annuale condivisibile |
 | 2026-12-20 | Ryanair | [Immediately no](instagram/2026-ryanair-immediately-no.md) | Engagement e personalità | Personalità meme del brand |
+| 2024-02-12 | CeraVe | [Michael CeraVe](instagram/2024-cerave-michael-cerave.md) | Awareness e posizionamento | Rumor controllato e reveal |
 
 Per aggiungere un caso, partire da [`../templates/example.md`](../templates/example.md).
+
+## X
+
+| Data | Brand | Esempio | Obiettivo | Pattern collegati |
+|---|---|---|---|---|
+| 2019-08-19 | Popeyes | [“…y'all good?”](x/2019-popeyes-yall-good.md) | Lancio e vendite | Risposta breve che ribalta la conversazione |
+| 2021-04-15 | Aldi UK | [#FreeCuthbert](x/2021-aldi-uk-freecuthbert.md) | Posizionamento e community | Risposta breve che ribalta la conversazione |
+
+## YouTube
+
+| Data | Brand | Esempio | Obiettivo | Pattern collegati |
+|---|---|---|---|---|
+| 2010-04-05 | Blendtec | [Will It Blend? iPad](youtube/2010-blendtec-will-it-blend-ipad.md) | Awareness e vendite | Prova estrema come dimostrazione |
+| 2013-11-14 | Volvo Trucks | [The Epic Split](youtube/2013-volvo-trucks-epic-split.md) | Awareness B2B | Prova estrema come dimostrazione |

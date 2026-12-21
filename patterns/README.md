@@ -13,6 +13,9 @@ Ogni pattern spiega obiettivo, funzionamento, contesti adatti, limiti, esempi co
 | [Lancio legato a una sfida](lancio-legato-a-una-sfida.md) | Product launch | Nike, Jacquemus |
 | [Prodotto come spettacolo](prodotto-come-spettacolo.md) | Awareness e condivisione | LEGO |
 | [Rituale annuale condivisibile](rituale-annuale-condivisibile.md) | Retention e condivisione | Spotify |
-| [Personalità meme del brand](personalita-meme-del-brand.md) | Engagement e riconoscibilità | Ryanair |
+| [Personalità meme del brand](personalita-meme-del-brand.md) | Engagement e riconoscibilità | Ryanair, Aldi UK |
+| [Prova estrema come dimostrazione](prova-estrema-come-dimostrazione.md) | Awareness e vendite | Blendtec, Volvo Trucks |
+| [Risposta breve che ribalta la conversazione](risposta-breve-che-ribalta-la-conversazione.md) | Posizionamento e lancio | Aldi UK, Popeyes |
+| [Rumor controllato e reveal](rumor-controllato-e-reveal.md) | Awareness e posizionamento | CeraVe |
 
 Per aggiungere un pattern, partire da [`../templates/pattern.md`](../templates/pattern.md).
