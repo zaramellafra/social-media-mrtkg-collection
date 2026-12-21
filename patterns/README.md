@@ -17,5 +17,9 @@ Ogni pattern spiega obiettivo, funzionamento, contesti adatti, limiti, esempi co
 | [Prova estrema come dimostrazione](prova-estrema-come-dimostrazione.md) | Awareness e vendite | Blendtec, Volvo Trucks |
 | [Risposta breve che ribalta la conversazione](risposta-breve-che-ribalta-la-conversazione.md) | Posizionamento e lancio | Aldi UK, Popeyes |
 | [Rumor controllato e reveal](rumor-controllato-e-reveal.md) | Awareness e posizionamento | CeraVe |
+| [Obiettivo numerico collettivo](obiettivo-numerico-collettivo.md) | Community e raccolta fondi | MrBeast |
+| [Racconto emotivo senza prodotto](racconto-emotivo-senza-prodotto.md) | Posizionamento e awareness | Thai Life Insurance |
+| [Pitch del founder senza filtri](pitch-del-founder-senza-filtri.md) | Lancio e vendite | Dollar Shave Club |
+| [Risposte personalizzate in tempo reale](risposte-personalizzate-in-tempo-reale.md) | Engagement e community | Old Spice |
 
 Per aggiungere un pattern, partire da [`../templates/pattern.md`](../templates/pattern.md).

@@ -15,6 +15,7 @@ Post effettivi pubblicati da brand importanti, organizzati per piattaforma princ
 | 2025-12-03 | Spotify | [Wrapped](instagram/2025-spotify-wrapped.md) | Retention e condivisione | Rituale annuale condivisibile |
 | 2026-12-20 | Ryanair | [Immediately no](instagram/2026-ryanair-immediately-no.md) | Engagement e personalità | Personalità meme del brand |
 | 2024-02-12 | CeraVe | [Michael CeraVe](instagram/2024-cerave-michael-cerave.md) | Awareness e posizionamento | Rumor controllato e reveal |
+| 2025-11-18 | Taffo | [Il jingle del centralino 06 76 76](instagram/2025-taffo-centralino-067676.md) | Awareness e memorabilità | Personalità meme, mascotte |
 
 Per aggiungere un caso, partire da [`../templates/example.md`](../templates/example.md).
 
@@ -31,3 +32,7 @@ Per aggiungere un caso, partire da [`../templates/example.md`](../templates/exam
 |---|---|---|---|---|
 | 2010-04-05 | Blendtec | [Will It Blend? iPad](youtube/2010-blendtec-will-it-blend-ipad.md) | Awareness e vendite | Prova estrema come dimostrazione |
 | 2013-11-14 | Volvo Trucks | [The Epic Split](youtube/2013-volvo-trucks-epic-split.md) | Awareness B2B | Prova estrema come dimostrazione |
+| 2010-02-04 | Old Spice | [The Man Your Man Could Smell Like](youtube/2010-old-spice-man-your-man.md) | Awareness e community | Risposte personalizzate in tempo reale |
+| 2012-03-06 | Dollar Shave Club | [Our Blades Are F***ing Great](youtube/2012-dollar-shave-club-our-blades.md) | Lancio e vendite | Pitch del founder senza filtri |
+| 2014-04 | Thai Life Insurance | [Unsung Hero](youtube/2014-thai-life-unsung-hero.md) | Posizionamento e awareness | Racconto emotivo senza prodotto |
+| 2019-10-25 | MrBeast | [#TeamTrees](youtube/2019-mrbeast-teamtrees.md) | Raccolta fondi e community | Obiettivo numerico collettivo |

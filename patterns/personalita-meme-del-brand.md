@@ -29,6 +29,8 @@ Quando il settore richiede formalità costante o il team non può moderare e ris
 
 - [Ryanair — Immediately no](../examples/instagram/2026-ryanair-immediately-no.md)
 - [Aldi UK — #FreeCuthbert](../examples/x/2021-aldi-uk-freecuthbert.md)
+- [Taffo — Il jingle del centralino 06 76 76](../examples/instagram/2025-taffo-centralino-067676.md)
+- [Old Spice — The Man Your Man Could Smell Like](../examples/youtube/2010-old-spice-man-your-man.md)
 
 ## Metriche da osservare
 

@@ -28,6 +28,7 @@ Quando il personaggio è sconosciuto o la partecipazione non ha conseguenze visi
 ## Esempi
 
 - [Duolingo — Il mistero della morte di Duo](../examples/instagram/2025-duolingo-morte-di-duo.md)
+- [Taffo — Il jingle del centralino 06 76 76](../examples/instagram/2025-taffo-centralino-067676.md)
 
 ## Metriche da osservare
 

@@ -79,6 +79,9 @@ Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distr
 - Le query con parole come breakdown, case study o strategy servono solo per scoperta: producono soprattutto contenuti di terzi. Per la verifica cercare sempre account ufficiale + nome campagna sulla piattaforma.
 - Un esempio entra solo se il post primario è ancora pubblicamente verificabile al momento dell'osservazione. Video rimossi o resi privati (es. campagne storiche YouTube) e post TikTok non verificabili senza login non bastano, anche se il successo è ben documentato da terzi: vanno registrati come scartati e riconsiderati solo se emerge una fonte primaria pubblica.
 - Per X, l'embed ufficiale può verificare autore, data e testo quando x.com blocca la navigazione; registrare eventuali letture metriche divergenti invece di scegliere la più alta.
+- La fonte primaria deve essere un post social del brand o di una collaborazione ufficiale: annunci stampa, newsroom aziendali e post di fan rilanciati dal brand non bastano da soli, anche se la campagna è celebre. Se l'URL del post ufficiale non è recuperabile, il candidato va scartato e registrato.
+- Per Instagram, valutare play, Mi piace e commenti rispetto alla base follower dell'account al momento dell'osservazione: un brand medio con play pari a molte volte i follower è un segnale più forte dei Mi piace assoluti di un grande brand.
+- Se le fonti secondarie divergono sulla data di pubblicazione, registrarlo in scheda invece di scegliere una data precisa non verificata sul post.
 
 ## Limiti permanenti
 
@@ -90,5 +93,6 @@ Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distr
 
 ## Changelog delle regole
 
+- **2026-12-21 (round 2)** — Chiarito che stampa, newsroom e post di fan non sono fonte primaria social; aggiunta valutazione Instagram rispetto alla base follower e registrazione delle date divergenti. Motivo: KFC FCK (print), REI #OptOutside (newsroom) e Wendy's #NuggsForCarter (post del fan, URL ufficiale non recuperato) scartati nonostante il successo documentato; Taffo accettato per play pari a circa 15 volte i follower.
 - **2026-12-21 (round 1)** — Aggiunta regola di verifica: fonte primaria ancora pubblica e verificabile; embed ufficiale X ammesso come verifica; query breakdown/case study solo per scoperta. Motivo: candidati e.l.f., Dove e Always scartati perché il post primario non era più verificabile pubblicamente.
 - **2026-12-21** — Ambito aperto a qualsiasi brand con una campagna social di successo; introdotti punteggio di selezione, round quotidiano e revisione delle query a ogni round.
