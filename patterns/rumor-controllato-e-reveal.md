@@ -36,6 +36,7 @@ Quando il rumor può creare confusione su sicurezza, salute o caratteristiche re
 ## Esempi
 
 - [CeraVe — Michael CeraVe](../examples/instagram/2024-cerave-michael-cerave.md)
+- [Specsavers — La partnership con la GTA sbagliata](../examples/facebook/2026-specsavers-gta-sbagliata.md)
 
 ## Adattamento pratico
 

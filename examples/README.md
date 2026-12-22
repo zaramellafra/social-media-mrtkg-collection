@@ -16,6 +16,8 @@ Post effettivi pubblicati da brand importanti, organizzati per piattaforma princ
 | 2026-12-20 | Ryanair | [Immediately no](instagram/2026-ryanair-immediately-no.md) | Engagement e personalità | Personalità meme del brand |
 | 2024-02-12 | CeraVe | [Michael CeraVe](instagram/2024-cerave-michael-cerave.md) | Awareness e posizionamento | Rumor controllato e reveal |
 | 2025-11-18 | Taffo | [Il jingle del centralino 06 76 76](instagram/2025-taffo-centralino-067676.md) | Awareness e memorabilità | Personalità meme, mascotte |
+| 2025-09-05 | Nubank x Netflix | [Pezinho, il piede di Wandinha](instagram/2025-nubank-pezinho.md) | Awareness e adozione prodotto | Mascotte, collaborazione pop-culture |
+| 2026-11-23 | Remedy Sodaly | [La missione per far provare la bibita a Harry Styles](instagram/2026-remedy-sodaly-harry.md) | Awareness e community | Missione seriale, personalità meme |
 
 Per aggiungere un caso, partire da [`../templates/example.md`](../templates/example.md).
 
@@ -36,3 +38,9 @@ Per aggiungere un caso, partire da [`../templates/example.md`](../templates/exam
 | 2012-03-06 | Dollar Shave Club | [Our Blades Are F***ing Great](youtube/2012-dollar-shave-club-our-blades.md) | Lancio e vendite | Pitch del founder senza filtri |
 | 2014-04 | Thai Life Insurance | [Unsung Hero](youtube/2014-thai-life-unsung-hero.md) | Posizionamento e awareness | Racconto emotivo senza prodotto |
 | 2019-10-25 | MrBeast | [#TeamTrees](youtube/2019-mrbeast-teamtrees.md) | Raccolta fondi e community | Obiettivo numerico collettivo |
+
+## Facebook
+
+| Data | Brand | Esempio | Obiettivo | Pattern collegati |
+|---|---|---|---|---|
+| 2026-11-18 | Specsavers | [La partnership con la GTA sbagliata](facebook/2026-specsavers-gta-sbagliata.md) | Awareness e posizionamento | Partnership con l'omonimo sbagliato, rumor e reveal |

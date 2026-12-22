@@ -82,6 +82,9 @@ Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distr
 - La fonte primaria deve essere un post social del brand o di una collaborazione ufficiale: annunci stampa, newsroom aziendali e post di fan rilanciati dal brand non bastano da soli, anche se la campagna è celebre. Se l'URL del post ufficiale non è recuperabile, il candidato va scartato e registrato.
 - Per Instagram, valutare play, Mi piace e commenti rispetto alla base follower dell'account al momento dell'osservazione: un brand medio con play pari a molte volte i follower è un segnale più forte dei Mi piace assoluti di un grande brand.
 - Se le fonti secondarie divergono sulla data di pubblicazione, registrarlo in scheda invece di scegliere una data precisa non verificata sul post.
+- Per X, gli embed nelle fonti secondarie spesso non espongono l'URL permanente nella ricerca testuale: se l'ID del post ufficiale non è recuperabile e verificabile, il candidato va scartato anche se le metriche sono note (innocent, Yorkshire Tea, Greggs nel round 3). Meglio un esempio in meno che un link non verificato.
+- Un post ufficiale con caption criptica può essere fonte primaria valida se l'immagine e il contesto secondario confermano la meccanica (Specsavers su Facebook); registrarlo esplicitamente in scheda.
+- Per i brand piccoli, i Mi piace rispetto alla base follower sono un segnale primario: circa un quarto dei follower su un singolo Reel (Remedy Sodaly) vale più di grandi numeri assoluti di un grande brand.
 
 ## Limiti permanenti
 
@@ -93,6 +96,7 @@ Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distr
 
 ## Changelog delle regole
 
+- **2026-12-22 (round 3)** — Aggiunte regole su URL X non recuperabili, caption criptiche con contesto confermato ed engagement relativo dei brand piccoli. Motivo: innocent/Yorkshire Tea/Greggs scartati per ID post non verificabile; Specsavers e Remedy Sodaly accettati per evidenza earned e relativa.
 - **2026-12-21 (round 2)** — Chiarito che stampa, newsroom e post di fan non sono fonte primaria social; aggiunta valutazione Instagram rispetto alla base follower e registrazione delle date divergenti. Motivo: KFC FCK (print), REI #OptOutside (newsroom) e Wendy's #NuggsForCarter (post del fan, URL ufficiale non recuperato) scartati nonostante il successo documentato; Taffo accettato per play pari a circa 15 volte i follower.
 - **2026-12-21 (round 1)** — Aggiunta regola di verifica: fonte primaria ancora pubblica e verificabile; embed ufficiale X ammesso come verifica; query breakdown/case study solo per scoperta. Motivo: candidati e.l.f., Dove e Always scartati perché il post primario non era più verificabile pubblicamente.
 - **2026-12-21** — Ambito aperto a qualsiasi brand con una campagna social di successo; introdotti punteggio di selezione, round quotidiano e revisione delle query a ogni round.

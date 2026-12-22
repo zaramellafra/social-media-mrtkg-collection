@@ -31,6 +31,7 @@ Quando il settore richiede formalità costante o il team non può moderare e ris
 - [Aldi UK — #FreeCuthbert](../examples/x/2021-aldi-uk-freecuthbert.md)
 - [Taffo — Il jingle del centralino 06 76 76](../examples/instagram/2025-taffo-centralino-067676.md)
 - [Old Spice — The Man Your Man Could Smell Like](../examples/youtube/2010-old-spice-man-your-man.md)
+- [Remedy Sodaly — La missione per far provare la bibita a Harry Styles](../examples/instagram/2026-remedy-sodaly-harry.md)
 
 ## Metriche da osservare
 

@@ -21,5 +21,7 @@ Ogni pattern spiega obiettivo, funzionamento, contesti adatti, limiti, esempi co
 | [Racconto emotivo senza prodotto](racconto-emotivo-senza-prodotto.md) | Posizionamento e awareness | Thai Life Insurance |
 | [Pitch del founder senza filtri](pitch-del-founder-senza-filtri.md) | Lancio e vendite | Dollar Shave Club |
 | [Risposte personalizzate in tempo reale](risposte-personalizzate-in-tempo-reale.md) | Engagement e community | Old Spice |
+| [Partnership con l'omonimo sbagliato](partnership-omonimo-sbagliato.md) | Awareness e posizionamento | Specsavers |
+| [Missione seriale verso un testimonial irraggiungibile](missione-seriale-testimonial.md) | Awareness e community | Remedy Sodaly |
 
 Per aggiungere un pattern, partire da [`../templates/pattern.md`](../templates/pattern.md).

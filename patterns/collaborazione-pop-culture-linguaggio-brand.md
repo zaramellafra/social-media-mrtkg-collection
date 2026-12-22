@@ -31,6 +31,7 @@ Quando la collaborazione è solo opportunistica o richiede di snaturare il brand
 - [Jacquemus + Nike — Moon Shoe](../examples/instagram/2025-jacquemus-nike-moon-shoe.md)
 - [LEGO x Marvel — Il trono di Doctor Doom](../examples/instagram/2026-lego-marvel-doctor-doom.md)
 - [Volvo Trucks — The Epic Split](../examples/youtube/2013-volvo-trucks-epic-split.md)
+- [Nubank — Pezinho, il piede di Wandinha](../examples/instagram/2025-nubank-pezinho.md)
 
 ## Metriche da osservare
 
