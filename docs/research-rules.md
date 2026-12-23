@@ -85,6 +85,9 @@ Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distr
 - Per X, gli embed nelle fonti secondarie spesso non espongono l'URL permanente nella ricerca testuale: se l'ID del post ufficiale non è recuperabile e verificabile, il candidato va scartato anche se le metriche sono note (innocent, Yorkshire Tea, Greggs nel round 3). Meglio un esempio in meno che un link non verificato.
 - Un post ufficiale con caption criptica può essere fonte primaria valida se l'immagine e il contesto secondario confermano la meccanica (Specsavers su Facebook); registrarlo esplicitamente in scheda.
 - Per i brand piccoli, i Mi piace rispetto alla base follower sono un segnale primario: circa un quarto dei follower su un singolo Reel (Remedy Sodaly) vale più di grandi numeri assoluti di un grande brand.
+- Per TikTok, il link "View original" incorporato in un breakdown secondario può recuperare l'ID del post ufficiale; la pagina pubblica del post espone play, Mi piace, commenti, condivisioni e salvataggi senza login e basta come verifica primaria (Chipotle #GuacDance, round 4).
+- Un canale YouTube rinominato dopo la campagna resta fonte primaria se la descrizione del video dichiara l'origine ufficiale e il video è lo stesso (Dumb Ways to Die: canale oggi omonimo, descrizione "a safety campaign by Metro Trains"); registrarlo in scheda. Al contrario, una copia del film su un canale personale non è fonte primaria anche se il contenuto è identico (manifesto Back Market su canale di terzi scartato, usato il film sul canale ufficiale).
+- Distinguere sempre le metriche del singolo post primario da quelle dell'intera campagna: un film manifesto può avere poche view mentre i visual social della stessa campagna generano le interazioni record (Back Market). In scheda vanno riportate entrambe, etichettate.
 
 ## Limiti permanenti
 
@@ -95,6 +98,8 @@ Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distr
 - Non rimuovere esempi esistenti senza richiesta esplicita di Fra.
 
 ## Changelog delle regole
+
+- **2026-12-23 (round 4)** — Aggiunte regole su recupero ID TikTok da link incorporati nei breakdown, canali YouTube rinominati o copie su canali personali, e distinzione tra metriche del post primario e della campagna. Motivo: Chipotle accettato come primo esempio TikTok verificabile; Dumb Ways to Die e Back Market accettati registrando canale e metriche corrette; Korean Air e Nissin scartati perché i video ufficiali sono ora privati, Wendy's "Meat" scartato perché x.com restituisce 403 in verifica.
 
 - **2026-12-22 (round 3)** — Aggiunte regole su URL X non recuperabili, caption criptiche con contesto confermato ed engagement relativo dei brand piccoli. Motivo: innocent/Yorkshire Tea/Greggs scartati per ID post non verificabile; Specsavers e Remedy Sodaly accettati per evidenza earned e relativa.
 - **2026-12-21 (round 2)** — Chiarito che stampa, newsroom e post di fan non sono fonte primaria social; aggiunta valutazione Instagram rispetto alla base follower e registrazione delle date divergenti. Motivo: KFC FCK (print), REI #OptOutside (newsroom) e Wendy's #NuggsForCarter (post del fan, URL ufficiale non recuperato) scartati nonostante il successo documentato; Taffo accettato per play pari a circa 15 volte i follower.

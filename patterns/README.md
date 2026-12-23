@@ -23,5 +23,8 @@ Ogni pattern spiega obiettivo, funzionamento, contesti adatti, limiti, esempi co
 | [Risposte personalizzate in tempo reale](risposte-personalizzate-in-tempo-reale.md) | Engagement e community | Old Spice |
 | [Partnership con l'omonimo sbagliato](partnership-omonimo-sbagliato.md) | Awareness e posizionamento | Specsavers |
 | [Missione seriale verso un testimonial irraggiungibile](missione-seriale-testimonial.md) | Awareness e community | Remedy Sodaly |
+| [Hijack di un formato iconico altrui](hijack-formato-iconico-altrui.md) | Awareness e posizionamento | Inspired by Iceland, Back Market |
+| [Challenge UGC con ricompensa a scadenza](challenge-ugc-ricompensa-scadenza.md) | Engagement e vendite | Chipotle |
+| [Messaggio serio in formato entertainment](messaggio-serio-formato-entertainment.md) | Education e posizionamento | Metro Trains Melbourne |
 
 Per aggiungere un pattern, partire da [`../templates/pattern.md`](../templates/pattern.md).

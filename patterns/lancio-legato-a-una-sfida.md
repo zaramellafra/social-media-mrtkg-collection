@@ -31,6 +31,7 @@ Quando la sfida è artificiale o non dice nulla sul valore del prodotto.
 - [Nike Basketball — A'One](../examples/instagram/2025-nike-basketball-aone.md)
 - [Jacquemus + Nike — Moon Shoe](../examples/instagram/2025-jacquemus-nike-moon-shoe.md)
 - [Popeyes — “…y'all good?”](../examples/x/2019-popeyes-yall-good.md)
+- [Chipotle — #GuacDance](../examples/tiktok/2019-chipotle-guacdance.md)
 
 ## Metriche da osservare
 

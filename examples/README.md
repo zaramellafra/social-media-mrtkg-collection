@@ -38,6 +38,15 @@ Per aggiungere un caso, partire da [`../templates/example.md`](../templates/exam
 | 2012-03-06 | Dollar Shave Club | [Our Blades Are F***ing Great](youtube/2012-dollar-shave-club-our-blades.md) | Lancio e vendite | Pitch del founder senza filtri |
 | 2014-04 | Thai Life Insurance | [Unsung Hero](youtube/2014-thai-life-unsung-hero.md) | Posizionamento e awareness | Racconto emotivo senza prodotto |
 | 2019-10-25 | MrBeast | [#TeamTrees](youtube/2019-mrbeast-teamtrees.md) | Raccolta fondi e community | Obiettivo numerico collettivo |
+| 2021-11-11 | Inspired by Iceland | [Introducing the Icelandverse](youtube/2021-inspired-by-iceland-icelandverse.md) | Awareness e earned media | Hijack di un formato iconico altrui |
+| 2012-11-14 | Metro Trains Melbourne | [Dumb Ways to Die](youtube/2012-metro-trains-dumb-ways-to-die.md) | Education e posizionamento | Messaggio serio in formato entertainment |
+| 2025-04-14 | Back Market | [Let's End Fast Tech](youtube/2025-back-market-lets-end-fast-tech.md) | Awareness e posizionamento | Hijack di un formato iconico altrui |
+
+## TikTok
+
+| Data | Brand | Esempio | Obiettivo | Pattern collegati |
+|---|---|---|---|---|
+| 2019-07-26 | Chipotle | [#GuacDance](tiktok/2019-chipotle-guacdance.md) | Engagement e vendite digitali | Challenge UGC con ricompensa a scadenza |
 
 ## Facebook
 
