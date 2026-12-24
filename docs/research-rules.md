@@ -88,6 +88,9 @@ Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distr
 - Per TikTok, il link "View original" incorporato in un breakdown secondario può recuperare l'ID del post ufficiale; la pagina pubblica del post espone play, Mi piace, commenti, condivisioni e salvataggi senza login e basta come verifica primaria (Chipotle #GuacDance, round 4).
 - Un canale YouTube rinominato dopo la campagna resta fonte primaria se la descrizione del video dichiara l'origine ufficiale e il video è lo stesso (Dumb Ways to Die: canale oggi omonimo, descrizione "a safety campaign by Metro Trains"); registrarlo in scheda. Al contrario, una copia del film su un canale personale non è fonte primaria anche se il contenuto è identico (manifesto Back Market su canale di terzi scartato, usato il film sul canale ufficiale).
 - Distinguere sempre le metriche del singolo post primario da quelle dell'intera campagna: un film manifesto può avere poche view mentre i visual social della stessa campagna generano le interazioni record (Back Market). In scheda vanno riportate entrambe, etichettate.
+- Un post sul profilo di un creator può essere fonte primaria solo se la collaborazione ufficiale col brand è documentata (agenzia/brand la dichiarano, brand taggato) e va registrato esplicitamente in scheda come collaborazione, con le metriche del creator e la sua base follower (KitKat Sudafrica x Rory Petzer, round 5). Un post di creator senza collaborazione documentata resta materiale di terzi.
+- Per gli account piccolissimi il rapporto play/follower è l'evidenza principale: oltre mille volte la base (Pumpynotes, 3,5M play con 2.751 follower) vale più di grandi numeri assoluti, ma va sempre affiancato dai commenti, che mostrano partecipazione e non solo esposizione raccomandata.
+- I breakdown di marketing su Instagram/LinkedIn che raccontano una campagna famosa (Surreal, Vaseline Verified) non recuperano quasi mai l'URL del post primario: senza ID verificabile il candidato va scartato e registrato, anche con metriche dichiarate enormi. X resta non verificabile in browser (403) anche per post con ID noto.
 
 ## Limiti permanenti
 
@@ -98,6 +101,8 @@ Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distr
 - Non rimuovere esempi esistenti senza richiesta esplicita di Fra.
 
 ## Changelog delle regole
+
+- **2026-12-24 (round 5)** — Aggiunte regole su post di creator come fonte primaria solo con collaborazione ufficiale documentata, rapporto play/follower per account piccolissimi e scarto di campagne famose senza URL primario recuperabile dai breakdown. Motivo: KitKat Sudafrica accettato come collaborazione documentata, Pumpynotes accettato per play pari a circa 1.280 volte i follower; Surreal scartato perché x.com restituisce 403 anche con ID noto e nessun post primario Instagram è emerso, Vaseline Verified scartata perché nessun post ufficiale verificabile è stato recuperato nonostante 136M view dichiarate.
 
 - **2026-12-23 (round 4)** — Aggiunte regole su recupero ID TikTok da link incorporati nei breakdown, canali YouTube rinominati o copie su canali personali, e distinzione tra metriche del post primario e della campagna. Motivo: Chipotle accettato come primo esempio TikTok verificabile; Dumb Ways to Die e Back Market accettati registrando canale e metriche corrette; Korean Air e Nissin scartati perché i video ufficiali sono ora privati, Wendy's "Meat" scartato perché x.com restituisce 403 in verifica.
 

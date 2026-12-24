@@ -26,5 +26,8 @@ Ogni pattern spiega obiettivo, funzionamento, contesti adatti, limiti, esempi co
 | [Hijack di un formato iconico altrui](hijack-formato-iconico-altrui.md) | Awareness e posizionamento | Inspired by Iceland, Back Market |
 | [Challenge UGC con ricompensa a scadenza](challenge-ugc-ricompensa-scadenza.md) | Engagement e vendite | Chipotle |
 | [Messaggio serio in formato entertainment](messaggio-serio-formato-entertainment.md) | Education e posizionamento | Metro Trains Melbourne |
+| [Sfida visiva con risposta nei commenti](sfida-visiva-risposta-commenti.md) | Engagement e awareness | Pumpynotes |
+| [Promessa pubblica dai commenti](promessa-pubblica-dai-commenti.md) | Community e sviluppo prodotto | Scrub Daddy |
+| [Slogan reso letterale dalla notizia](slogan-reso-letterale-notizia.md) | Awareness e posizionamento | KitKat Sudafrica |
 
 Per aggiungere un pattern, partire da [`../templates/pattern.md`](../templates/pattern.md).

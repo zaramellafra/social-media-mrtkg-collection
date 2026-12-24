@@ -18,6 +18,8 @@ Post effettivi pubblicati da brand importanti, organizzati per piattaforma princ
 | 2025-11-18 | Taffo | [Il jingle del centralino 06 76 76](instagram/2025-taffo-centralino-067676.md) | Awareness e memorabilità | Personalità meme, mascotte |
 | 2025-09-05 | Nubank x Netflix | [Pezinho, il piede di Wandinha](instagram/2025-nubank-pezinho.md) | Awareness e adozione prodotto | Mascotte, collaborazione pop-culture |
 | 2026-11-23 | Remedy Sodaly | [La missione per far provare la bibita a Harry Styles](instagram/2026-remedy-sodaly-harry.md) | Awareness e community | Missione seriale, personalità meme |
+| 2026-12-20 | Pumpynotes | [IMPOSSIBLE, il gioco dei bicchieri di Natale](instagram/2026-pumpynotes-impossible-cup-game.md) | Awareness e engagement | Sfida visiva con risposta nei commenti, mascotte |
+| 2026-11-21 | KitKat Sudafrica x Rory Petzer | [96 KitKat per la "pausa" di Rassie Erasmus](instagram/2026-kitkat-sudafrica-break-rassie.md) | Awareness e posizionamento | Slogan reso letterale dalla notizia |
 
 Per aggiungere un caso, partire da [`../templates/example.md`](../templates/example.md).
 
@@ -47,6 +49,7 @@ Per aggiungere un caso, partire da [`../templates/example.md`](../templates/exam
 | Data | Brand | Esempio | Obiettivo | Pattern collegati |
 |---|---|---|---|---|
 | 2019-07-26 | Chipotle | [#GuacDance](tiktok/2019-chipotle-guacdance.md) | Engagement e vendite digitali | Challenge UGC con ricompensa a scadenza |
+| 2025-08-14 | Scrub Daddy | ["Ellen, we are working on it"](tiktok/2025-scrub-daddy-promessa-ellen.md) | Community e sviluppo prodotto | Promessa pubblica dai commenti |
 
 ## Facebook
 
