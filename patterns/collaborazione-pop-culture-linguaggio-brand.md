@@ -32,6 +32,8 @@ Quando la collaborazione è solo opportunistica o richiede di snaturare il brand
 - [LEGO x Marvel — Il trono di Doctor Doom](../examples/instagram/2026-lego-marvel-doctor-doom.md)
 - [Volvo Trucks — The Epic Split](../examples/youtube/2013-volvo-trucks-epic-split.md)
 - [Nubank — Pezinho, il piede di Wandinha](../examples/instagram/2025-nubank-pezinho.md)
+- [e.l.f. Cosmetics x Liquid Death — Corpse Paint](../examples/youtube/2024-elf-liquid-death-corpse-paint.md)
+- [Plasmon x Sammontana — Il gelato-merenda della nostalgia](../examples/instagram/2025-plasmon-sammontana-gelatomerenda.md)
 
 ## Metriche da osservare
 

@@ -91,6 +91,10 @@ Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distr
 - Un post sul profilo di un creator può essere fonte primaria solo se la collaborazione ufficiale col brand è documentata (agenzia/brand la dichiarano, brand taggato) e va registrato esplicitamente in scheda come collaborazione, con le metriche del creator e la sua base follower (KitKat Sudafrica x Rory Petzer, round 5). Un post di creator senza collaborazione documentata resta materiale di terzi.
 - Per gli account piccolissimi il rapporto play/follower è l'evidenza principale: oltre mille volte la base (Pumpynotes, 3,5M play con 2.751 follower) vale più di grandi numeri assoluti, ma va sempre affiancato dai commenti, che mostrano partecipazione e non solo esposizione raccomandata.
 - I breakdown di marketing su Instagram/LinkedIn che raccontano una campagna famosa (Surreal, Vaseline Verified) non recuperano quasi mai l'URL del post primario: senza ID verificabile il candidato va scartato e registrato, anche con metriche dichiarate enormi. X resta non verificabile in browser (403) anche per post con ID noto.
+- Per YouTube, gli embed incorporati nei breakdown e nella stampa di settore recuperano l'ID del film ufficiale (CRED, Cadbury, e.l.f. x Liquid Death, round 6): verificare canale, data, view e Mi piace sulla pagina pubblica del video, e distinguere le view del film madre da quelle dichiarate dell'intera campagna distribuita in versioni locali o su altre piattaforme.
+- Due candidati forti dello stesso Paese nello stesso round si accettano solo se settore e meccanica differiscono davvero (India round 6: fintech contro-tipo e cioccolato personalizzato locale); altrimenti il secondo si rimanda al round successivo per non concentrare la rotazione.
+- Per un'influencer virtuale di proprietà (Lu do Magalu), l'account del brand è la fonte primaria, ma i follower accumulati non sono evidenza del singolo post: contano play e commenti del contenuto rispetto alla base, più i risultati di campagna dichiarati, etichettati come tali.
+- Le cifre di conversione attribuite a un film nelle fonti secondarie vanno controllate per anno e campagna: se le fonti divergono su quale edizione le ha prodotte (iscrizioni CRED 2020 vs 2021), registrarle come divergenti invece di attribuirle al post in scheda.
 
 ## Limiti permanenti
 
@@ -101,6 +105,8 @@ Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distr
 - Non rimuovere esempi esistenti senza richiesta esplicita di Fra.
 
 ## Changelog delle regole
+
+- **2026-12-25 (round 6)** — Aggiunte regole su recupero ID YouTube dagli embed nei breakdown, due candidati dello stesso Paese solo con settore e meccanica diversi, evidenza per influencer virtuali di proprietà e cifre di conversione divergenti tra edizioni di una campagna. Motivo: CRED e Cadbury accettati entrambi India ma con meccaniche opposte; Lu do Magalu accettata per play e commenti del Reel, non per i 10 milioni di follower; Gymshark66 rimandato al round successivo per il limite di 5, Lidlize e Ocean Spray scartati per URL primario non recuperato.
 
 - **2026-12-24 (round 5)** — Aggiunte regole su post di creator come fonte primaria solo con collaborazione ufficiale documentata, rapporto play/follower per account piccolissimi e scarto di campagne famose senza URL primario recuperabile dai breakdown. Motivo: KitKat Sudafrica accettato come collaborazione documentata, Pumpynotes accettato per play pari a circa 1.280 volte i follower; Surreal scartato perché x.com restituisce 403 anche con ID noto e nessun post primario Instagram è emerso, Vaseline Verified scartata perché nessun post ufficiale verificabile è stato recuperato nonostante 136M view dichiarate.
 

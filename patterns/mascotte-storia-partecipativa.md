@@ -30,6 +30,7 @@ Quando il personaggio è sconosciuto o la partecipazione non ha conseguenze visi
 - [Duolingo — Il mistero della morte di Duo](../examples/instagram/2025-duolingo-morte-di-duo.md)
 - [Taffo — Il jingle del centralino 06 76 76](../examples/instagram/2025-taffo-centralino-067676.md)
 - [Nubank — Pezinho, il piede di Wandinha](../examples/instagram/2025-nubank-pezinho.md)
+- [Magazine Luiza x Wella — Lu diventa bionda](../examples/instagram/2026-magalu-wella-lu-bionda.md)
 
 ## Metriche da osservare
 

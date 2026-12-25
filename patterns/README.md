@@ -29,5 +29,8 @@ Ogni pattern spiega obiettivo, funzionamento, contesti adatti, limiti, esempi co
 | [Sfida visiva con risposta nei commenti](sfida-visiva-risposta-commenti.md) | Engagement e awareness | Pumpynotes |
 | [Promessa pubblica dai commenti](promessa-pubblica-dai-commenti.md) | Community e sviluppo prodotto | Scrub Daddy |
 | [Slogan reso letterale dalla notizia](slogan-reso-letterale-notizia.md) | Awareness e posizionamento | KitKat Sudafrica |
+| [Celebrità contro tipo](celebrita-contro-tipo.md) | Awareness | CRED |
+| [Spazio media ceduto ai negozi locali](spazio-media-ceduto-negozi-locali.md) | Posizionamento e vendite | Cadbury Celebrations |
+| [Influencer virtuale di proprietà del brand](influencer-virtuale-di-proprieta.md) | Awareness e vendite | Magazine Luiza |
 
 Per aggiungere un pattern, partire da [`../templates/pattern.md`](../templates/pattern.md).

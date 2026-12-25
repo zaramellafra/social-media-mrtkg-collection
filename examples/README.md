@@ -20,6 +20,8 @@ Post effettivi pubblicati da brand importanti, organizzati per piattaforma princ
 | 2026-11-23 | Remedy Sodaly | [La missione per far provare la bibita a Harry Styles](instagram/2026-remedy-sodaly-harry.md) | Awareness e community | Missione seriale, personalità meme |
 | 2026-12-20 | Pumpynotes | [IMPOSSIBLE, il gioco dei bicchieri di Natale](instagram/2026-pumpynotes-impossible-cup-game.md) | Awareness e engagement | Sfida visiva con risposta nei commenti, mascotte |
 | 2026-11-21 | KitKat Sudafrica x Rory Petzer | [96 KitKat per la "pausa" di Rassie Erasmus](instagram/2026-kitkat-sudafrica-break-rassie.md) | Awareness e posizionamento | Slogan reso letterale dalla notizia |
+| 2026-02-04 | Magazine Luiza x Wella | [Lu diventa bionda per il Carnevale](instagram/2026-magalu-wella-lu-bionda.md) | Awareness e vendite | Influencer virtuale di proprietà, mascotte |
+| 2025-04-04 | Plasmon x Sammontana | [Il gelato-merenda della nostalgia](instagram/2025-plasmon-sammontana-gelatomerenda.md) | Lancio e vendite | Collaborazione pop-culture |
 
 Per aggiungere un caso, partire da [`../templates/example.md`](../templates/example.md).
 
@@ -43,6 +45,9 @@ Per aggiungere un caso, partire da [`../templates/example.md`](../templates/exam
 | 2021-11-11 | Inspired by Iceland | [Introducing the Icelandverse](youtube/2021-inspired-by-iceland-icelandverse.md) | Awareness e earned media | Hijack di un formato iconico altrui |
 | 2012-11-14 | Metro Trains Melbourne | [Dumb Ways to Die](youtube/2012-metro-trains-dumb-ways-to-die.md) | Education e posizionamento | Messaggio serio in formato entertainment |
 | 2025-04-14 | Back Market | [Let's End Fast Tech](youtube/2025-back-market-lets-end-fast-tech.md) | Awareness e posizionamento | Hijack di un formato iconico altrui |
+| 2021-04-09 | CRED | [Indiranagar ka Gunda, Rahul Dravid contro tipo](youtube/2021-cred-indiranagar-ka-gunda.md) | Awareness e iscrizioni | Celebrità contro tipo |
+| 2021-10-23 | Cadbury Celebrations | [Not Just A Cadbury Ad](youtube/2021-cadbury-not-just-a-cadbury-ad.md) | Posizionamento e vendite | Spazio media ceduto ai negozi locali |
+| 2024-03-26 | e.l.f. Cosmetics x Liquid Death | [Corpse Paint, il drop assurdo](youtube/2024-elf-liquid-death-corpse-paint.md) | Lancio e vendite | Collaborazione pop-culture, lancio legato a una sfida |
 
 ## TikTok
 
