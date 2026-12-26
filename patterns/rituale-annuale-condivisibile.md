@@ -28,6 +28,7 @@ Quando i dati sono deboli, sensibili o non aggiungono valore per l'utente.
 ## Esempi
 
 - [Spotify — Wrapped](../examples/instagram/2025-spotify-wrapped.md)
+- [Gymshark — Gymshark66](../examples/instagram/2025-gymshark-gymshark66.md)
 
 ## Metriche da osservare
 

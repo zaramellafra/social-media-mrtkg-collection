@@ -36,6 +36,7 @@ Quando il tema richiede gravità (lutti recenti, vittime identificabili) o quand
 ## Esempi
 
 - [Metro Trains Melbourne — Dumb Ways to Die](../examples/youtube/2012-metro-trains-dumb-ways-to-die.md)
+- [New Zealand Police — Freeze!](../examples/youtube/2017-nz-police-freeze.md)
 
 ## Adattamento pratico
 

@@ -37,6 +37,7 @@ Quando la prova è truccata, pericolosa, sprecona in modo percepito come offensi
 
 - [Blendtec — Will It Blend? iPad](../examples/youtube/2010-blendtec-will-it-blend-ipad.md)
 - [Volvo Trucks — The Epic Split](../examples/youtube/2013-volvo-trucks-epic-split.md)
+- [Grab Filippine — No Sweat Summer](../examples/instagram/2024-grab-filippine-no-sweat-summer.md)
 
 ## Adattamento pratico
 

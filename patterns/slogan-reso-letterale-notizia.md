@@ -37,6 +37,7 @@ Notizie tragiche o divisive dove il gesto sembrerebbe cinico, o quando servirebb
 ## Esempi
 
 - [KitKat Sudafrica — 96 KitKat per la "pausa" di Rassie Erasmus](../examples/instagram/2026-kitkat-sudafrica-break-rassie.md)
+- [Sydney Water — "Hey Drake, this yours?"](../examples/instagram/2025-sydney-water-hey-drake.md)
 
 ## Adattamento pratico
 

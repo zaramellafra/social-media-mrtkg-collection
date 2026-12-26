@@ -95,6 +95,11 @@ Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distr
 - Due candidati forti dello stesso Paese nello stesso round si accettano solo se settore e meccanica differiscono davvero (India round 6: fintech contro-tipo e cioccolato personalizzato locale); altrimenti il secondo si rimanda al round successivo per non concentrare la rotazione.
 - Per un'influencer virtuale di proprietà (Lu do Magalu), l'account del brand è la fonte primaria, ma i follower accumulati non sono evidenza del singolo post: contano play e commenti del contenuto rispetto alla base, più i risultati di campagna dichiarati, etichettati come tali.
 - Le cifre di conversione attribuite a un film nelle fonti secondarie vanno controllate per anno e campagna: se le fonti divergono su quale edizione le ha prodotte (iscrizioni CRED 2020 vs 2021), registrarle come divergenti invece di attribuirle al post in scheda.
+- Audit round 7: Instagram (16/33) e YouTube (12/33) sono sovrarappresentati, TikTok (2), Facebook (1), LinkedIn e Threads (0) sono i buchi; Regno Unito e USA ricorrono spesso. Nei prossimi round privilegiare TikTok, Facebook e Paesi/settori nuovi a parità di punteggio, senza abbassare la soglia.
+- Audit round 7: 24 pattern per 33 esempi, molti con un solo esempio. Collegare i nuovi esempi a pattern esistenti e crearne uno nuovo solo se unisce almeno due casi o il meccanismo è davvero distinto (ruolo del brand messo a concorso: Tesco + Gymshark).
+- Per Facebook i post classici sono quasi non indicizzati dai motori di ricerca e gli ID primari raramente recuperabili (Sainsbury's Gary scartato): la via praticabile sono i Reel recenti citati con URL esplicito nella stampa locale, verificando che l'engagement del post Facebook stesso dimostri successo e non solo il totale cross-canale (Asda borderline, non accettato).
+- Un rapporto play/Mi piace anomalo su TikTok o Instagram (decine di milioni di play con engagement quasi nullo, es. Octopus Energy Italia; play pari a 18 volte i follower con 216 Mi piace, Peet's UAE) segnala probabile amplificazione paid: i play da soli non sono evidenza organica, servono condivisioni, commenti o risultati dichiarati attribuibili, etichettati.
+- I candidati verificati ma rimandati per limite di 5 o rotazione (IKEA Singapore, Jet2, Currys, Always, Peet's UAE, Cerveza Águila dopo il round 7) vanno registrati nel log con URL primario e punteggio e rivalutati per primi nel round successivo, riverificando le metriche: la coda non è un'accettazione automatica.
 
 ## Limiti permanenti
 
@@ -105,6 +110,8 @@ Ogni sette round: audit di duplicati, link, indici, coerenza dei pattern e distr
 - Non rimuovere esempi esistenti senza richiesta esplicita di Fra.
 
 ## Changelog delle regole
+
+- **2026-12-26 (round 7, audit)** — Audit dei primi 7 round: nessun duplicato di URL primario, indici completi, nessun link relativo rotto; distribuzione Instagram 16, YouTube 12, TikTok 2, X 2, Facebook 1 su 33. Aggiunte regole su rotazione verso piattaforme/Paesi sottorappresentati, contenimento dei pattern con un solo esempio, recupero ID Facebook solo da Reel citati con URL esplicito, rapporto play/engagement anomalo come segnale di amplificazione paid e coda dei candidati verificati rimandati. Motivo: Tesco accettato come terzo TikTok, Gymshark66 rimandato dal round 6 finalmente incluso, Asda e Octopus Energy Italia scartati per evidenza debole o anomala nonostante primari verificati.
 
 - **2026-12-25 (round 6)** — Aggiunte regole su recupero ID YouTube dagli embed nei breakdown, due candidati dello stesso Paese solo con settore e meccanica diversi, evidenza per influencer virtuali di proprietà e cifre di conversione divergenti tra edizioni di una campagna. Motivo: CRED e Cadbury accettati entrambi India ma con meccaniche opposte; Lu do Magalu accettata per play e commenti del Reel, non per i 10 milioni di follower; Gymshark66 rimandato al round successivo per il limite di 5, Lidlize e Ocean Spray scartati per URL primario non recuperato.
 

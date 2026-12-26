@@ -22,6 +22,9 @@ Post effettivi pubblicati da brand importanti, organizzati per piattaforma princ
 | 2026-11-21 | KitKat Sudafrica x Rory Petzer | [96 KitKat per la "pausa" di Rassie Erasmus](instagram/2026-kitkat-sudafrica-break-rassie.md) | Awareness e posizionamento | Slogan reso letterale dalla notizia |
 | 2026-02-04 | Magazine Luiza x Wella | [Lu diventa bionda per il Carnevale](instagram/2026-magalu-wella-lu-bionda.md) | Awareness e vendite | Influencer virtuale di proprietà, mascotte |
 | 2025-04-04 | Plasmon x Sammontana | [Il gelato-merenda della nostalgia](instagram/2025-plasmon-sammontana-gelatomerenda.md) | Lancio e vendite | Collaborazione pop-culture |
+| 2024-04-03 | Grab Filippine | [No Sweat Summer, il sudore a cascata](instagram/2024-grab-filippine-no-sweat-summer.md) | Awareness e vendite | Prova estrema come dimostrazione |
+| 2025-02-20 | Sydney Water | ["Hey Drake, this yours?"](instagram/2025-sydney-water-hey-drake.md) | Awareness e posizionamento | Slogan reso letterale dalla notizia, personalità meme |
+| 2025-03-31 | Gymshark | [Gymshark66, 66 giorni per diventare un atleta del brand](instagram/2025-gymshark-gymshark66.md) | Community e engagement | Ruolo del brand messo a concorso, rituale annuale |
 
 Per aggiungere un caso, partire da [`../templates/example.md`](../templates/example.md).
 
@@ -48,6 +51,7 @@ Per aggiungere un caso, partire da [`../templates/example.md`](../templates/exam
 | 2021-04-09 | CRED | [Indiranagar ka Gunda, Rahul Dravid contro tipo](youtube/2021-cred-indiranagar-ka-gunda.md) | Awareness e iscrizioni | Celebrità contro tipo |
 | 2021-10-23 | Cadbury Celebrations | [Not Just A Cadbury Ad](youtube/2021-cadbury-not-just-a-cadbury-ad.md) | Posizionamento e vendite | Spazio media ceduto ai negozi locali |
 | 2024-03-26 | e.l.f. Cosmetics x Liquid Death | [Corpse Paint, il drop assurdo](youtube/2024-elf-liquid-death-corpse-paint.md) | Lancio e vendite | Collaborazione pop-culture, lancio legato a una sfida |
+| 2017-11 | New Zealand Police | [Freeze!, il video di reclutamento con 70 veri agenti](youtube/2017-nz-police-freeze.md) | Recruiting e posizionamento | Messaggio serio in formato entertainment |
 
 ## TikTok
 
@@ -55,6 +59,7 @@ Per aggiungere un caso, partire da [`../templates/example.md`](../templates/exam
 |---|---|---|---|---|
 | 2019-07-26 | Chipotle | [#GuacDance](tiktok/2019-chipotle-guacdance.md) | Engagement e vendite digitali | Challenge UGC con ricompensa a scadenza |
 | 2025-08-14 | Scrub Daddy | ["Ellen, we are working on it"](tiktok/2025-scrub-daddy-promessa-ellen.md) | Community e sviluppo prodotto | Promessa pubblica dai commenti |
+| 2022-09-26 | Tesco | [#TescoVoiceOfCheckout, l'audizione per diventare la voce delle casse](tiktok/2022-tesco-voice-of-checkout.md) | Awareness e community | Ruolo del brand messo a concorso, challenge UGC |
 
 ## Facebook
 

@@ -36,6 +36,8 @@ Quando la ricompensa cannibalizza vendite che ci sarebbero state comunque, o qua
 ## Esempi
 
 - [Chipotle — #GuacDance](../examples/tiktok/2019-chipotle-guacdance.md)
+- [Tesco — #TescoVoiceOfCheckout](../examples/tiktok/2022-tesco-voice-of-checkout.md)
+- [Gymshark — Gymshark66](../examples/instagram/2025-gymshark-gymshark66.md)
 
 ## Adattamento pratico
 
